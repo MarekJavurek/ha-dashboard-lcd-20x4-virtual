@@ -1,0 +1,5 @@
+{
+  "name": "LCD 20x4 Virtual Card",
+  "filename": "lcd-hd44780-card.js",
+  "render_readme": true
+}
