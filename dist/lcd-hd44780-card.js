@@ -17,7 +17,7 @@
  * Richard Hull and contributors; originally from an AVR Freaks 5x7 font, transposed
  * by JLCArchibald). Five columns per glyph, bit 0 = top row.
  *
- * MIT License - see LICENSE.
+ * MIT License - see LICENSE and THIRD_PARTY_NOTICES.md.
  */
 
 const CARD_VERSION = "1.0.0";

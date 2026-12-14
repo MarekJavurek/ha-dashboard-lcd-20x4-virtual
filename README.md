@@ -144,6 +144,6 @@ Any sensor will do. A template sensor (Settings → Devices & services → Helpe
 
 ## Credits and license
 
-MIT License, see [LICENSE](LICENSE).
+MIT License, see [LICENSE](LICENSE). Third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 The 5×8 font bit patterns come from `LCD_FONT` of [luma.core](https://github.com/rm-hull/luma.core) (MIT License, © Richard Hull and contributors).
